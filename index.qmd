@@ -27,8 +27,8 @@ The goal of *Introductory Bayes in Context* is to provide discipline-specific ac
 
 i) the notion of (and relationship between) the *prior* and *posterior*
 ii) extracting and interpreting *credible intervals* from a posterior distribution
-iii) Bayesian approaches to hypothesis tests comparing two populations  (*coming 2025*)
-iv) Hierarchical models (*coming 2025*)
+iii) Bayesian approaches to hypothesis tests comparing two populations
+iv) Hierarchical models
 
 We've developed a basic framework for these activities and are actively building versions of them in several discipline-specific contexts. See the `Context-Free` tab below for links to the activity framework. Additionally, see the discipline-specific tabs for versions of the activities developed in contexts from those disciplines. We will continue to update this page as new contexts are added. If you are interested in working with us to develop versions of these activities in your own context, check out the `Future Development` tab.
 
@@ -45,7 +45,7 @@ Below are links to the context-free versions of the *Introductory Bayes in Conte
 i) [Activity 1, *From the Prior to the Posterior*](https://agmath.github.io/IntroductoryBayesInContext/ContextFreeActivity1_v2.html)
 ii) [Activity 2, *Bayesian Boundaries: Investigating Credible Intervals*](https://agmath.github.io/IntroductoryBayesInContext/ContextFreeActivity2_v2.html)
 iii) [Activity 3, *Bayesian Data Analysis: Testing Hypotheses*](https://agmath.github.io/IntroductoryBayesInContext/ContextFreeActivity3.html) (currently in development)
-iv) Activity 4, *Hierarchical Models* (Coming in 2025)
+iv) Activity 4, *Hierarchical Models*
 
 ## Biology (Chytrid Fungus)
 
@@ -65,18 +65,6 @@ i) [Activity 1, *From the Prior to the Posterior*](https://agmath.github.io/Intr
 ii) [Activity 2, *Bayesian Boundaries: Investigating Credible Intervals*](https://agmath.github.io/IntroductoryBayesInContext/act2_bio_chytrid_v2.html)
 iii) Activity 3, *Bayesian Data Analysis: Testing Hypotheses* (coming in 2025)
 iv) Activity 4, *Hierarchical Models* (coming in 2025)
-
-## Criminal Justice (Coming in 2025)
-
-Collaborative work with faculty members from the Justice Studies department at Southern New Hampshire University is planned to begin during Spring 2025. The goal is to develop versions of these activities which will be utilized in the early weeks of a research methods course, introducing these students to Bayesian methodologies.
-
-Check back here for updates!
-
-## Environmental Science (Coming Spring 2026)
-
-We are scheduled to begin working with Erhen Mohler, of James Madison University, in 2025 to build out versions of the *Introductory Bayes in Context* activities in an Environmental Science context. In particular, we are excited to collaborate on the hierarchical modeling activity together. 
-
-Check back here for updates!
 
 ## Future Development
 
